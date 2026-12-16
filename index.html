@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کلاس Commit 🔧 — Commit Class</title>
+<style>
+:root{--bg:#0b1220;--card:#16213a;--card2:#1d2c4d;--ink:#f4f7ff;--muted:#a9b8d8;--acc:#ffb84d;--good:#4ade80;--bad:#f87171;--line:#2b3d66}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:920px;margin:0 auto;padding:20px 16px 60px}
+header{text-align:center;padding:28px 0 8px}h1{margin:0;font-size:2.2rem}.sub{color:var(--acc);font-weight:700}.intro{color:var(--muted);max-width:680px;margin:10px auto}
+.langbar{display:flex;gap:8px;justify-content:center;margin:14px 0}
+button{background:var(--acc);color:#20140a;border:0;border-radius:999px;padding:10px 20px;font-weight:800;cursor:pointer;font-size:1rem}
+button.ghost{background:var(--card2);color:var(--ink);border:1px solid var(--line)}
+button.on{outline:3px solid var(--good)}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin:20px 0}
+h2{margin-top:0}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:16px}
+pre{background:#0a0f1e;border:1px solid var(--line);border-radius:12px;padding:12px;white-space:pre-wrap;word-break:break-word;direction:ltr;text-align:left;font-size:.92rem}
+.choices{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.choices button{padding:8px 14px;font-size:.92rem}
+.feedback{min-height:1.6em;font-weight:700}.ok{color:var(--good)}.no{color:var(--bad)}
+label{display:block;font-weight:700;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:11px 13px;border-radius:12px;border:1px solid var(--line);background:#0a0f1e;color:var(--ink);font-size:1rem;font-family:inherit}
+textarea{min-height:110px}.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.scorebar{height:14px;background:#0a0f1e;border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+.scorebar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--good));width:0;transition:width .4s}
+.badge{opacity:.45;text-align:center}.badge.unlocked{opacity:1;border-color:var(--good)}.badge .icon{font-size:2rem}
+.safety{background:#3a2410;border:1px solid #8a5a1e;border-radius:14px;padding:14px;margin-top:14px}
+footer{text-align:center;color:var(--muted);padding:20px}
+.filelabel{display:inline-block;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-weight:800;cursor:pointer}
+input[type=file]{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1 id="title"></h1><div class="sub" id="subtitle"></div><p class="intro" id="intro"></p>
+  <div class="langbar"><button id="langFa" class="ghost">فارسی</button><button id="langEn" class="ghost">English</button></div>
+  <div><span id="progressLabel"></span>: <b id="progressText">0%</b></div>
+  <div class="scorebar" style="max-width:420px;margin:8px auto"><i id="progressBar"></i></div>
+</header>
+
+<section><h2 id="gameTitle"></h2><p class="muted" id="gameIntro"></p>
+<div><span id="scoreLabel"></span>: <b id="gameScore">0</b> / <span id="gameTotal"></span></div>
+<div class="grid" id="game"></div></section>
+
+<section><h2 id="historyTitle"></h2><p class="muted" id="historyIntro"></p><div class="grid" id="histories"></div></section>
+
+<section><h2 id="builderTitle"></h2><p class="muted" id="builderIntro"></p>
+<label id="typeLabel"></label><select id="bType"></select>
+<label id="scopeLabel"></label><input id="bScope" placeholder="language-pack">
+<label id="summaryLabel"></label><input id="bSummary">
+<label id="whyLabel"></label><input id="bWhy">
+<label id="testLabel"></label><input id="bTest">
+<div class="row"><button id="buildBtn"></button><button id="copyBtn" class="ghost"></button><button id="dlMsgBtn" class="ghost"></button><span class="feedback" id="copyFeedback"></span></div>
+<pre id="builtOut"></pre></section>
+
+<section><h2 id="checkerTitle"></h2><p class="muted" id="checkerIntro"></p>
+<textarea id="checkInput"></textarea>
+<div class="row"><button id="checkBtn"></button><b id="gradeOut"></b></div>
+<ul id="issues"></ul></section>
+
+<section><h2 id="quizTitle"></h2><p class="muted" id="quizIntro"></p><div id="quiz"></div></section>
+
+<section><h2 id="badgesTitle"></h2><p class="muted" id="badgesIntro"></p><div class="grid" id="badges"></div>
+<div class="row"><button id="exportProgress" class="ghost"></button></div></section>
+
+<section><h2 id="honestTitle"></h2><p id="honest"></p><div class="safety" id="safetyBox"></div></section>
+
+<section><h2 id="langTitle"></h2><p class="muted" id="langIntro"></p>
+<div class="row">
+<button id="dlFa" class="ghost"></button><button id="dlEn" class="ghost"></button><button id="dlTemplate" class="ghost"></button>
+<label class="filelabel" for="packFile" id="importLabel"></label><input type="file" id="packFile" accept=".json,application/json">
+<button id="packExport" class="ghost"></button></div>
+<p class="feedback" id="packFeedback"></p></section>
+
+<footer id="footer"></footer>
+</div>
+<script src="locales/packs.js"></script>
+<script src="locales/pack-tools.js"></script>
+<script src="commit-tools.js"></script>
+<script>
+(function(){
+'use strict';
+var esc=window.TINA_PACK_TOOLS.escapeHtml;
+var pack=window.TINA_PACKS.fa;
+var state={game:{},quiz:{},built:false,checked:false,language:false};
+function $(id){return document.getElementById(id)}
+function t(k){return pack.ui[k]||k}
+function download(name,text){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},500)}
+function badgesUnlocked(){
+ var g=Object.keys(state.game).filter(function(k){return state.game[k]}).length;
+ var q=Object.keys(state.quiz).filter(function(k){return state.quiz[k]}).length;
+ return {'first-game':g>=1,'sharp-eye':g>=4,builder:state.built,checker:state.checked,quiz:q>=pack.quiz.length,language:state.language};
+}
+function renderProgress(){
+ var b=badgesUnlocked(),n=Object.keys(b).filter(function(k){return b[k]}).length;
+ var pct=Math.round(n/pack.badges.length*100);
+ $('progressText').textContent=pct+'%';$('progressBar').style.width=pct+'%';
+}
+function render(){
+ document.documentElement.lang=pack.meta.code;document.documentElement.dir=pack.meta.dir;
+ $('title').textContent=t('title');$('subtitle').textContent=t('subtitle');$('intro').textContent=t('intro');
+ $('progressLabel').textContent=t('progress');
+ $('gameTitle').textContent=t('gameTitle');$('gameIntro').textContent=t('gameIntro');$('scoreLabel').textContent=t('score');
+ $('gameTotal').textContent=pack.scenarios.length;
+ $('gameScore').textContent=Object.keys(state.game).filter(function(k){return state.game[k]}).length;
+ $('game').innerHTML=pack.scenarios.map(function(s){
+  var done=state.game[s.id]!==undefined;
+  return '<div class="card"><h3>'+esc(s.icon)+' '+esc(s.title)+'</h3><pre>'+esc(s.message)+'</pre>'+
+  '<div class="choices">'+['repair','living','depends'].map(function(c){
+    return '<button class="ghost" data-game="'+esc(s.id)+'" data-choice="'+c+'"'+(done?' disabled':'')+'>'+esc(t(c))+'</button>'}).join('')+'</div>'+
+  '<p class="feedback '+(done?(state.game[s.id]?'ok':'no'):'')+'">'+(done?esc((state.game[s.id]?t('correct'):t('wrong'))+' '+s.explanation):'')+'</p></div>'}).join('');
+ $('historyTitle').textContent=t('historyTitle');$('historyIntro').textContent=t('historyIntro');
+ $('histories').innerHTML=pack.histories.map(function(h){
+  return '<div class="card"><h3>'+esc(h.icon)+' '+esc(h.title)+'</h3><pre>'+esc(h.messages.join('\n'))+'</pre><p>'+esc(h.verdict)+'</p></div>'}).join('');
+ $('builderTitle').textContent=t('builderTitle');$('builderIntro').textContent=t('builderIntro');
+ $('typeLabel').textContent=t('type');$('scopeLabel').textContent=t('scope');$('summaryLabel').textContent=t('summary');
+ $('whyLabel').textContent=t('why');$('testLabel').textContent=t('test');
+ $('bSummary').placeholder=t('summaryPh');$('bWhy').placeholder=t('whyPh');$('bTest').placeholder=t('testPh');
+ var cur=$('bType').value||'feat';
+ $('bType').innerHTML=window.COMMIT_TOOLS.TYPES.map(function(x){
+   return '<option value="'+x+'"'+(x===cur?' selected':'')+'>'+x+' — '+esc(t('type'+x.charAt(0).toUpperCase()+x.slice(1)))+'</option>'}).join('');
+ $('buildBtn').textContent=t('build');$('copyBtn').textContent=t('copy');$('dlMsgBtn').textContent=t('download');
+ $('checkerTitle').textContent=t('checkerTitle');$('checkerIntro').textContent=t('checkerIntro');
+ $('checkInput').placeholder=t('messagePh');$('checkBtn').textContent=t('check');
+ $('quizTitle').textContent=t('quizTitle');$('quizIntro').textContent=t('quizIntro');
+ $('quiz').innerHTML=pack.quiz.map(function(q){
+  var done=state.quiz[q.id]!==undefined;
+  return '<div class="card" style="margin:12px 0"><h3>'+esc(q.question)+'</h3><div class="choices">'+
+   q.options.map(function(o,i){return '<button class="ghost" data-quiz="'+esc(q.id)+'" data-i="'+i+'"'+(done?' disabled':'')+'>'+esc(o)+'</button>'}).join('')+
+   '</div><p class="feedback '+(done?(state.quiz[q.id]?'ok':'no'):'')+'">'+(done?esc((state.quiz[q.id]?t('correct'):t('wrong'))+' '+q.explanation):'')+'</p></div>'}).join('');
+ $('badgesTitle').textContent=t('badgesTitle');$('badgesIntro').textContent=t('badgesIntro');
+ var un=badgesUnlocked();
+ $('badges').innerHTML=pack.badges.map(function(b){
+  return '<div class="card badge'+(un[b.id]?' unlocked':'')+'"><div class="icon">'+esc(b.icon)+'</div><h3>'+esc(b.title)+'</h3><p class="muted">'+esc(b.description)+'</p><b>'+esc(un[b.id]?t('unlocked'):t('locked'))+'</b></div>'}).join('');
+ $('exportProgress').textContent=t('exportProgress');
+ $('honestTitle').textContent=t('honestTitle');$('honest').textContent=t('honest');
+ $('safetyBox').innerHTML='<b>⚠️</b> '+esc(pack.safety.secrets)+'<br>'+esc(pack.safety.honesty)+'<br>'+esc(pack.safety.reviewNote);
+ $('langTitle').textContent=t('langTitle');$('langIntro').textContent=t('langIntro');
+ $('dlFa').textContent=t('dlFa');$('dlEn').textContent=t('dlEn');$('dlTemplate').textContent=t('dlTemplate');
+ $('importLabel').textContent=t('importPack');$('packExport').textContent=t('exportPack');
+ $('footer').textContent=t('footer');
+ $('langFa').className='ghost'+(pack.meta.code==='fa'?' on':'');
+ $('langEn').className='ghost'+(pack.meta.code==='en'?' on':'');
+ renderProgress();
+ document.querySelectorAll('[data-game]').forEach(function(btn){btn.onclick=function(){
+   var s=pack.scenarios.filter(function(x){return x.id===btn.dataset.game})[0];
+   state.game[s.id]=(btn.dataset.choice===s.correct);render();}});
+ document.querySelectorAll('[data-quiz]').forEach(function(btn){btn.onclick=function(){
+   var q=pack.quiz.filter(function(x){return x.id===btn.dataset.quiz})[0];
+   state.quiz[q.id]=(Number(btn.dataset.i)===q.correct);render();}});
+}
+$('langFa').onclick=function(){pack=window.TINA_PACKS.fa;render()};
+$('langEn').onclick=function(){pack=window.TINA_PACKS.en;render()};
+$('buildBtn').onclick=function(){
+ $('builtOut').textContent=window.COMMIT_TOOLS.buildMessage({type:$('bType').value,scope:$('bScope').value,summary:$('bSummary').value,why:$('bWhy').value,test:$('bTest').value});
+ state.built=true;render();};
+$('copyBtn').onclick=function(){
+ var text=$('builtOut').textContent;if(!text)return;
+ if(navigator.clipboard)navigator.clipboard.writeText(text);
+ $('copyFeedback').textContent=t('copied');};
+$('dlMsgBtn').onclick=function(){if($('builtOut').textContent)download('commit-message.txt',$('builtOut').textContent)};
+$('checkBtn').onclick=function(){
+ var r=window.COMMIT_TOOLS.checkMessage($('checkInput').value);
+ var map={empty:'issueEmpty',vague:'issueVague',long:'issueLong',noWhy:'issueNoWhy',noTest:'issueNoTest',caps:'issueCaps',secret:'issueSecret',good:'issueGood'};
+ $('gradeOut').textContent=t('grade')+': '+r.score+'/100 — '+(r.score>=80?t('good'):t('improve'));
+ $('issues').innerHTML=r.issues.map(function(i){return '<li>'+esc(t(map[i]))+'</li>'}).join('');
+ if(r.score>=80)state.checked=true;render();};
+$('exportProgress').onclick=function(){
+ download('commit-class-progress.json',JSON.stringify({game:state.game,quiz:state.quiz,badges:badgesUnlocked()},null,2));};
+$('dlFa').onclick=function(){state.language=true;download('fa.json',JSON.stringify(window.TINA_PACKS.fa,null,2));render()};
+$('dlEn').onclick=function(){state.language=true;download('en.json',JSON.stringify(window.TINA_PACKS.en,null,2));render()};
+$('dlTemplate').onclick=function(){state.language=true;download('template.json',JSON.stringify(window.TINA_PACK_TOOLS.blankTemplate(window.TINA_PACKS.en),null,2));render()};
+$('packExport').onclick=function(){download(pack.meta.code+'.json',JSON.stringify(pack,null,2))};
+$('packFile').onchange=function(){
+ var f=$('packFile').files[0];if(!f)return;
+ f.text().then(function(text){
+  var input;try{input=JSON.parse(text)}catch(e){$('packFeedback').textContent=t('packBad');return}
+  var v=window.TINA_PACK_TOOLS.validatePack(input,window.TINA_PACKS.en);
+  if(!v.ok){$('packFeedback').textContent=t('packBad')+' '+v.errors.join('; ');return}
+  pack=window.TINA_PACK_TOOLS.mergePack(input,window.TINA_PACKS.en);
+  state.language=true;render();
+  $('packFeedback').textContent=t('packOk')+(v.missing.length?' ('+v.missing.length+')':'');
+ });};
+render();
+})();
+</script>
+</body>
+</html>

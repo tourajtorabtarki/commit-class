@@ -1,0 +1,22 @@
+{
+  "packs": [
+    {
+      "code": "fa",
+      "file": "fa.json",
+      "dir": "rtl",
+      "name": "فارسی"
+    },
+    {
+      "code": "en",
+      "file": "en.json",
+      "dir": "ltr",
+      "name": "English"
+    }
+  ],
+  "policy": {
+    "demandDriven": "A language is built when a real person asks for it.",
+    "wholeAppSwitch": "The whole app switches, including RTL/LTR.",
+    "safetyStrings": "Translated only after second-person review (meta.safetyReviewed).",
+    "fallback": "Missing or empty keys stay English."
+  }
+}

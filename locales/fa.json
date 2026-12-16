@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "code": "fa",
+    "name": "فارسی",
+    "dir": "rtl",
+    "reviewed": true,
+    "safetyReviewed": true
+  },
+  "ui": {
+    "title": "کلاس Commit 🔧",
+    "subtitle": "تعمیرگاه دائمی یا برنامهٔ زنده؟",
+    "intro": "هر Commit یک صفحه از دفتر برنامه است. پیام خوب می‌گوید چه عوض شد، چرا و چطور مطمئن شدیم؛ نه فقط «درستش کردم».",
+    "gameTitle": "بازی: این تاریخچه چه می‌گوید؟",
+    "gameIntro": "پیام را بخوان و حدس بزن: تعمیرگاه دائمی، برنامهٔ زنده، یا هر دو ممکن است و باید خود تغییر را دید؟",
+    "repair": "تعمیرگاه دائمی 🔧",
+    "living": "برنامهٔ زنده 🌱",
+    "depends": "باید تغییر را دید 👀",
+    "score": "امتیاز",
+    "correct": "آفرین! درست گفتی 🎉",
+    "wrong": "اشکالی ندارد؛ همین‌جا یاد می‌گیریم 🌱",
+    "historyTitle": "دو تاریخچه، دو داستان",
+    "historyIntro": "تعداد Commit به‌تنهایی کلاس برنامه را تعیین نمی‌کند؛ پیام‌ها و تغییرهای واقعی داستان را می‌گویند.",
+    "builderTitle": "سازندهٔ پیام Commit",
+    "builderIntro": "چهار تکهٔ ساده را پر کن؛ پیام روشن ساخته می‌شود.",
+    "type": "نوع تغییر",
+    "scope": "بخش برنامه (اختیاری)",
+    "summary": "چه عوض شد؟",
+    "why": "چرا لازم بود؟",
+    "test": "چطور مطمئن شدی؟",
+    "build": "پیام را بساز ✨",
+    "copy": "کپی کن",
+    "copied": "کپی شد ✅",
+    "download": "دانلود پیام",
+    "typeFeat": "قابلیت تازه",
+    "typeFix": "رفع اشکال",
+    "typeDocs": "سند و راهنما",
+    "typeTest": "تست",
+    "typeRefactor": "بهتر کردن ساختار",
+    "typeChore": "کار نگهداری",
+    "summaryPh": "مثلاً: دکمهٔ دانلود بستهٔ زبان را اضافه کن",
+    "whyPh": "مثلاً: کاربر بدون کمک زبان خودش را بسازد",
+    "testPh": "مثلاً: تست بستهٔ زبان PASS شد",
+    "checkerTitle": "بررسی‌کنندهٔ پیام",
+    "checkerIntro": "پیام خودت را بچسبان؛ نمره و پیشنهاد ساده می‌گیری. این داور نهایی نیست، معلم کمکی است.",
+    "messagePh": "پیام Commit را اینجا بنویس…",
+    "check": "بررسی کن 🔍",
+    "grade": "نمره",
+    "good": "پیام روشن است؛ آفرین 🎉",
+    "improve": "کمی روشن‌ترش کنیم 🌱",
+    "quizTitle": "آزمون کوتاه کلاس",
+    "quizIntro": "شش سؤال؛ اشتباه هم بخشی از یادگیری است.",
+    "badgesTitle": "نشان‌های تو 🏅",
+    "badgesIntro": "نشان برای پیشرفت واقعی است، نه عدد الکی.",
+    "locked": "هنوز باز نشده",
+    "unlocked": "باز شد 🎉",
+    "honestTitle": "حرف صادقانه",
+    "honest": "Commit زیاد یعنی برنامه خراب بوده؟ نه همیشه. اگر همهٔ پیام‌ها «درستش کردم، باز خراب شد» باشد، بله بوی تعمیرگاه می‌دهد. اگر هر Commit یک قابلیت، تست یا درس روشن باشد، برنامه زنده است و رشد می‌کند. ما Commit الکی زیاد نمی‌کنیم.",
+    "langTitle": "بستهٔ زبان خودت را بساز 🌍",
+    "langIntro": "هلو بپر تو گلو: دانلود کن، ترجمه کن، وارد کن؛ کل برنامه به زبان تو عوض می‌شود.",
+    "dlFa": "دانلود فارسی",
+    "dlEn": "دانلود English",
+    "dlTemplate": "دانلود قالب خالی",
+    "importPack": "وارد کردن بستهٔ زبان",
+    "exportPack": "خروجی بستهٔ فعلی",
+    "packOk": "بسته پذیرفته شد 🎉",
+    "packBad": "بسته کامل نیست؛ کلیدهای گمشده انگلیسی می‌مانند.",
+    "progress": "پیشرفت کلاس",
+    "exportProgress": "دانلود پیشرفت",
+    "footer": "ساخته‌شده از تجربهٔ واقعی؛ بدون ردیابی، کوکی یا سرور. واقعیت داور نهایی است.",
+    "issueEmpty": "پیام خالی است.",
+    "issueVague": "پیام مبهم است؛ بگو دقیقاً چه عوض شد.",
+    "issueLong": "عنوان خیلی بلند است؛ زیر ۷۲ حرف روشن‌تر است.",
+    "issueNoWhy": "دلیل تغییر را در متن پیام بنویس.",
+    "issueNoTest": "بنویس چطور مطمئن شدی؛ تست یا بررسی واقعی.",
+    "issueCaps": "همهٔ حروف بزرگ فریاد به نظر می‌رسد.",
+    "issueSecret": "هشدار: شبیه رمز یا کلید است؛ هرگز در Commit نگذار.",
+    "issueGood": "عنوان کوتاه، روشن و مشخص است."
+  },
+  "scenarios": [
+    {
+      "id": "fix1",
+      "icon": "🔧",
+      "title": "تعمیر پشت تعمیر",
+      "message": "fix stuff\nfix again\nplease work\nfinal fix (really)",
+      "correct": "repair",
+      "explanation": "پیام‌ها نمی‌گویند چه عوض شد؛ فقط بوی تعمیرگاه دائمی می‌دهند."
+    },
+    {
+      "id": "feat1",
+      "icon": "🌱",
+      "title": "رشد روشن",
+      "message": "feat: add language-pack download\n\ndocs: explain private vs public\n\ntest: verify pack import",
+      "correct": "living",
+      "explanation": "هر پیام یک پیشرفت واقعی و مشخص را نشان می‌دهد."
+    },
+    {
+      "id": "many",
+      "icon": "📚",
+      "title": "عدد بزرگ",
+      "message": "۲٬۰۰۰ Commit در یک سال",
+      "correct": "depends",
+      "explanation": "عدد به‌تنهایی کافی نیست؛ باید پیام‌ها و تغییرها را دید."
+    },
+    {
+      "id": "one",
+      "icon": "🎁",
+      "title": "یک هدیهٔ کامل",
+      "message": "feat: gift beginner GitHub guide with FA/EN packs",
+      "correct": "living",
+      "explanation": "یک Commit هم می‌تواند یک هدیهٔ کامل و زنده باشد."
+    },
+    {
+      "id": "vague",
+      "icon": "🌫️",
+      "title": "پیام مه‌آلود",
+      "message": "update",
+      "correct": "repair",
+      "explanation": "«به‌روزرسانی» هیچ نمی‌گوید؛ نفر بعدی نمی‌فهمد چه شد."
+    },
+    {
+      "id": "test1",
+      "icon": "🧪",
+      "title": "اطمینان واقعی",
+      "message": "fix: stop trailing space in repo name\n\nTest: name check PASS",
+      "correct": "living",
+      "explanation": "اشکال، راه‌حل و تست روشن است؛ تعمیر صادقانه هم رشد است."
+    },
+    {
+      "id": "spam",
+      "icon": "🎈",
+      "title": "عدد الکی",
+      "message": "chore: empty commit 1\nchore: empty commit 2\nchore: empty commit 3",
+      "correct": "repair",
+      "explanation": "Commit خالی برای بزرگ نشان دادن عدد، کلاس نمی‌آورد."
+    },
+    {
+      "id": "learn",
+      "icon": "📓",
+      "title": "درس تجربه",
+      "message": "docs: record hidden-space mistake and checklist",
+      "correct": "living",
+      "explanation": "اشتباه به درس برای نفر بعدی تبدیل شده است."
+    }
+  ],
+  "histories": [
+    {
+      "id": "repair",
+      "icon": "🔧",
+      "title": "تعمیرگاه دائمی",
+      "messages": [
+        "fix",
+        "fix again",
+        "oops",
+        "update",
+        "final",
+        "final2",
+        "please work"
+      ],
+      "verdict": "خواننده نمی‌فهمد برنامه چه شد؛ فقط می‌فهمد هی خراب شده است."
+    },
+    {
+      "id": "living",
+      "icon": "🌱",
+      "title": "برنامهٔ زنده",
+      "messages": [
+        "feat: gift beginner guide",
+        "docs: explain README honestly",
+        "feat: add FA/EN language packs",
+        "test: verify pack import",
+        "docs: record hidden-space lesson",
+        "feat: add encouragement missions"
+      ],
+      "verdict": "هر صفحه یک قدم واقعی است؛ برنامه زنده است و رشد می‌کند."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Commit بیشتر یعنی چه؟",
+      "options": [
+        "حتماً برنامه خراب بوده",
+        "حتماً برنامه بهتر است",
+        "باید پیام‌ها و تغییرها را دید"
+      ],
+      "correct": 2,
+      "explanation": "عدد به‌تنهایی داور نیست."
+    },
+    {
+      "id": "q2",
+      "question": "کدام پیام روشن‌تر است؟",
+      "options": [
+        "update",
+        "fix stuff",
+        "fix: stop trailing space in repo name"
+      ],
+      "correct": 2,
+      "explanation": "اشکال دقیق نام برده شده است."
+    },
+    {
+      "id": "q3",
+      "question": "در متن پیام خوب چه می‌نویسیم؟",
+      "options": [
+        "فقط اسم خودمان",
+        "چرا و چطور مطمئن شدیم",
+        "رمز عبور"
+      ],
+      "correct": 1,
+      "explanation": "دلیل و تست، پیام را قابل اعتماد می‌کند."
+    },
+    {
+      "id": "q4",
+      "question": "Commit خالی برای زیاد شدن عدد؟",
+      "options": [
+        "کلاس می‌آورد",
+        "عدد الکی است",
+        "ستاره می‌آورد"
+      ],
+      "correct": 1,
+      "explanation": "پیشرفت واقعی مهم است، نه باد کردن عدد."
+    },
+    {
+      "id": "q5",
+      "question": "تعمیر صادقانه با تست روشن؟",
+      "options": [
+        "همیشه بد است",
+        "رشد واقعی است",
+        "باید پنهان شود"
+      ],
+      "correct": 1,
+      "explanation": "اشکال و راه‌حل و تست، درس است."
+    },
+    {
+      "id": "q6",
+      "question": "رمز یا کلید در پیام Commit؟",
+      "options": [
+        "هرگز",
+        "اگر خصوصی است اشکالی ندارد",
+        "برای تشویق خوب است"
+      ],
+      "correct": 0,
+      "explanation": "راز جای Commit نیست."
+    }
+  ],
+  "badges": [
+    {
+      "id": "first-game",
+      "icon": "🎮",
+      "title": "اولین حدس درست",
+      "description": "یک کارت بازی را درست جواب بده."
+    },
+    {
+      "id": "sharp-eye",
+      "icon": "👀",
+      "title": "چشم تیزبین",
+      "description": "چهار کارت بازی را درست جواب بده."
+    },
+    {
+      "id": "builder",
+      "icon": "✨",
+      "title": "پیام‌ساز",
+      "description": "با سازنده یک پیام بساز."
+    },
+    {
+      "id": "checker",
+      "icon": "🔍",
+      "title": "بررسی‌کننده",
+      "description": "پیامی با نمرهٔ ۸۰ یا بیشتر بررسی کن."
+    },
+    {
+      "id": "quiz",
+      "icon": "🎓",
+      "title": "فارغ‌التحصیل کلاس",
+      "description": "هر شش سؤال آزمون را درست جواب بده."
+    },
+    {
+      "id": "language",
+      "icon": "🌍",
+      "title": "هدیهٔ زبان",
+      "description": "بستهٔ زبان را دانلود یا وارد کن."
+    }
+  ],
+  "safety": {
+    "secrets": "هرگز رمز، کلید یا دادهٔ مردم را در Commit نگذار؛ حتی در مخزن خصوصی.",
+    "honesty": "عدد الکی و Commit خالی نساز؛ پیشرفت واقعی را ثبت کن.",
+    "reviewNote": "جمله‌های ایمنی هر زبان تازه فقط پس از بازبینی نفر دوم ترجمه می‌شوند."
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "code": "en",
+    "name": "English",
+    "dir": "ltr",
+    "reviewed": true,
+    "safetyReviewed": true
+  },
+  "ui": {
+    "title": "Commit Class 🔧",
+    "subtitle": "Permanent repair shop or living program?",
+    "intro": "Every commit is a page in the program's diary. A good message says what changed, why, and how we know it works — not just “fixed it”.",
+    "gameTitle": "Game: what does this history say?",
+    "gameIntro": "Read the message and guess: permanent repair shop, living program, or could be either and you must see the change?",
+    "repair": "Permanent repair shop 🔧",
+    "living": "Living program 🌱",
+    "depends": "Must see the change 👀",
+    "score": "Score",
+    "correct": "Well done! Correct 🎉",
+    "wrong": "No problem; this is where we learn 🌱",
+    "historyTitle": "Two histories, two stories",
+    "historyIntro": "Commit count alone does not set a program's class; the messages and real changes tell the story.",
+    "builderTitle": "Commit message builder",
+    "builderIntro": "Fill four simple pieces; a clear message is built.",
+    "type": "Change type",
+    "scope": "Area (optional)",
+    "summary": "What changed?",
+    "why": "Why was it needed?",
+    "test": "How do you know it works?",
+    "build": "Build the message ✨",
+    "copy": "Copy",
+    "copied": "Copied ✅",
+    "download": "Download message",
+    "typeFeat": "New feature",
+    "typeFix": "Bug fix",
+    "typeDocs": "Docs and guide",
+    "typeTest": "Test",
+    "typeRefactor": "Better structure",
+    "typeChore": "Maintenance",
+    "summaryPh": "e.g. add language-pack download button",
+    "whyPh": "e.g. users build their own language without help",
+    "testPh": "e.g. language-pack tests PASS",
+    "checkerTitle": "Message checker",
+    "checkerIntro": "Paste your message; get a score and simple suggestions. It is a helper teacher, not the final judge.",
+    "messagePh": "Write the commit message here…",
+    "check": "Check it 🔍",
+    "grade": "Score",
+    "good": "Clear message; well done 🎉",
+    "improve": "Let's make it clearer 🌱",
+    "quizTitle": "Short class quiz",
+    "quizIntro": "Six questions; mistakes are part of learning.",
+    "badgesTitle": "Your badges 🏅",
+    "badgesIntro": "Badges are for real progress, not fake numbers.",
+    "locked": "Not unlocked yet",
+    "unlocked": "Unlocked 🎉",
+    "honestTitle": "An honest word",
+    "honest": "Do many commits mean the program was broken? Not always. If every message says “fixed it, broke again”, yes, it smells like a repair shop. If each commit is a feature, test, or clear lesson, the program is alive and growing. We do not inflate commits.",
+    "langTitle": "Build your own language pack 🌍",
+    "langIntro": "Peach, jump in the throat: download, translate, import; the whole app switches to your language.",
+    "dlFa": "Download Persian",
+    "dlEn": "Download English",
+    "dlTemplate": "Download blank template",
+    "importPack": "Import language pack",
+    "exportPack": "Export current pack",
+    "packOk": "Pack accepted 🎉",
+    "packBad": "Pack is incomplete; missing keys stay English.",
+    "progress": "Class progress",
+    "exportProgress": "Download progress",
+    "footer": "Built from real experience; no tracking, cookies, or server. Reality is the final judge.",
+    "issueEmpty": "The message is empty.",
+    "issueVague": "The message is vague; say exactly what changed.",
+    "issueLong": "The subject is very long; under 72 characters is clearer.",
+    "issueNoWhy": "Write why the change was needed in the body.",
+    "issueNoTest": "Write how you know it works; a real test or check.",
+    "issueCaps": "All caps looks like shouting.",
+    "issueSecret": "Warning: this looks like a password or key; never put it in a commit.",
+    "issueGood": "The subject is short, clear, and specific."
+  },
+  "scenarios": [
+    {
+      "id": "fix1",
+      "icon": "🔧",
+      "title": "Repair after repair",
+      "message": "fix stuff\nfix again\nplease work\nfinal fix (really)",
+      "correct": "repair",
+      "explanation": "The messages do not say what changed; they only smell like a permanent repair shop."
+    },
+    {
+      "id": "feat1",
+      "icon": "🌱",
+      "title": "Clear growth",
+      "message": "feat: add language-pack download\n\ndocs: explain private vs public\n\ntest: verify pack import",
+      "correct": "living",
+      "explanation": "Each message shows a real, specific step forward."
+    },
+    {
+      "id": "many",
+      "icon": "📚",
+      "title": "A big number",
+      "message": "2,000 commits in one year",
+      "correct": "depends",
+      "explanation": "The number alone is not enough; look at the messages and changes."
+    },
+    {
+      "id": "one",
+      "icon": "🎁",
+      "title": "One complete gift",
+      "message": "feat: gift beginner GitHub guide with FA/EN packs",
+      "correct": "living",
+      "explanation": "One commit can be a complete, living gift."
+    },
+    {
+      "id": "vague",
+      "icon": "🌫️",
+      "title": "Foggy message",
+      "message": "update",
+      "correct": "repair",
+      "explanation": "“Update” says nothing; the next person cannot tell what happened."
+    },
+    {
+      "id": "test1",
+      "icon": "🧪",
+      "title": "Real confidence",
+      "message": "fix: stop trailing space in repo name\n\nTest: name check PASS",
+      "correct": "living",
+      "explanation": "Bug, fix, and test are clear; honest repair is also growth."
+    },
+    {
+      "id": "spam",
+      "icon": "🎈",
+      "title": "Fake numbers",
+      "message": "chore: empty commit 1\nchore: empty commit 2\nchore: empty commit 3",
+      "correct": "repair",
+      "explanation": "Empty commits to inflate a number add no class."
+    },
+    {
+      "id": "learn",
+      "icon": "📓",
+      "title": "Experience lesson",
+      "message": "docs: record hidden-space mistake and checklist",
+      "correct": "living",
+      "explanation": "A mistake became a lesson for the next person."
+    }
+  ],
+  "histories": [
+    {
+      "id": "repair",
+      "icon": "🔧",
+      "title": "Permanent repair shop",
+      "messages": [
+        "fix",
+        "fix again",
+        "oops",
+        "update",
+        "final",
+        "final2",
+        "please work"
+      ],
+      "verdict": "The reader cannot tell what the program became; only that it kept breaking."
+    },
+    {
+      "id": "living",
+      "icon": "🌱",
+      "title": "Living program",
+      "messages": [
+        "feat: gift beginner guide",
+        "docs: explain README honestly",
+        "feat: add FA/EN language packs",
+        "test: verify pack import",
+        "docs: record hidden-space lesson",
+        "feat: add encouragement missions"
+      ],
+      "verdict": "Each page is a real step; the program is alive and growing."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What do more commits mean?",
+      "options": [
+        "The program was surely broken",
+        "The program is surely better",
+        "Look at the messages and changes"
+      ],
+      "correct": 2,
+      "explanation": "The number alone is not the judge."
+    },
+    {
+      "id": "q2",
+      "question": "Which message is clearer?",
+      "options": [
+        "update",
+        "fix stuff",
+        "fix: stop trailing space in repo name"
+      ],
+      "correct": 2,
+      "explanation": "The exact bug is named."
+    },
+    {
+      "id": "q3",
+      "question": "What belongs in a good message body?",
+      "options": [
+        "Only our name",
+        "Why, and how we know it works",
+        "A password"
+      ],
+      "correct": 1,
+      "explanation": "Reason and test make a message trustworthy."
+    },
+    {
+      "id": "q4",
+      "question": "Empty commits to raise the count?",
+      "options": [
+        "They add class",
+        "They are fake numbers",
+        "They bring stars"
+      ],
+      "correct": 1,
+      "explanation": "Real progress matters, not inflating numbers."
+    },
+    {
+      "id": "q5",
+      "question": "An honest repair with a clear test?",
+      "options": [
+        "Always bad",
+        "Real growth",
+        "Must be hidden"
+      ],
+      "correct": 1,
+      "explanation": "Bug, fix, and test are a lesson."
+    },
+    {
+      "id": "q6",
+      "question": "A password or key in a commit message?",
+      "options": [
+        "Never",
+        "Fine if private",
+        "Good for encouragement"
+      ],
+      "correct": 0,
+      "explanation": "Secrets do not belong in commits."
+    }
+  ],
+  "badges": [
+    {
+      "id": "first-game",
+      "icon": "🎮",
+      "title": "First correct guess",
+      "description": "Answer one game card correctly."
+    },
+    {
+      "id": "sharp-eye",
+      "icon": "👀",
+      "title": "Sharp eye",
+      "description": "Answer four game cards correctly."
+    },
+    {
+      "id": "builder",
+      "icon": "✨",
+      "title": "Message builder",
+      "description": "Build a message with the builder."
+    },
+    {
+      "id": "checker",
+      "icon": "🔍",
+      "title": "Checker",
+      "description": "Check a message scoring 80 or more."
+    },
+    {
+      "id": "quiz",
+      "icon": "🎓",
+      "title": "Class graduate",
+      "description": "Answer all six quiz questions correctly."
+    },
+    {
+      "id": "language",
+      "icon": "🌍",
+      "title": "Language gift",
+      "description": "Download or import a language pack."
+    }
+  ],
+  "safety": {
+    "secrets": "Never put passwords, keys, or people's data in a commit; not even in a private repository.",
+    "honesty": "Do not create fake numbers or empty commits; record real progress.",
+    "reviewNote": "Safety strings in a new language are translated only after second-person review."
+  }
+}

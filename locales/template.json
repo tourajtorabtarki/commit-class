@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "code": "xx",
+    "name": "Your language",
+    "dir": "ltr",
+    "reviewed": false,
+    "safetyReviewed": false
+  },
+  "ui": {
+    "title": "",
+    "subtitle": "",
+    "intro": "",
+    "gameTitle": "",
+    "gameIntro": "",
+    "repair": "",
+    "living": "",
+    "depends": "",
+    "score": "",
+    "correct": "",
+    "wrong": "",
+    "historyTitle": "",
+    "historyIntro": "",
+    "builderTitle": "",
+    "builderIntro": "",
+    "type": "",
+    "scope": "",
+    "summary": "",
+    "why": "",
+    "test": "",
+    "build": "",
+    "copy": "",
+    "copied": "",
+    "download": "",
+    "typeFeat": "",
+    "typeFix": "",
+    "typeDocs": "",
+    "typeTest": "",
+    "typeRefactor": "",
+    "typeChore": "",
+    "summaryPh": "",
+    "whyPh": "",
+    "testPh": "",
+    "checkerTitle": "",
+    "checkerIntro": "",
+    "messagePh": "",
+    "check": "",
+    "grade": "",
+    "good": "",
+    "improve": "",
+    "quizTitle": "",
+    "quizIntro": "",
+    "badgesTitle": "",
+    "badgesIntro": "",
+    "locked": "",
+    "unlocked": "",
+    "honestTitle": "",
+    "honest": "",
+    "langTitle": "",
+    "langIntro": "",
+    "dlFa": "",
+    "dlEn": "",
+    "dlTemplate": "",
+    "importPack": "",
+    "exportPack": "",
+    "packOk": "",
+    "packBad": "",
+    "progress": "",
+    "exportProgress": "",
+    "footer": "",
+    "issueEmpty": "",
+    "issueVague": "",
+    "issueLong": "",
+    "issueNoWhy": "",
+    "issueNoTest": "",
+    "issueCaps": "",
+    "issueSecret": "",
+    "issueGood": ""
+  },
+  "scenarios": [
+    {
+      "id": "fix1",
+      "icon": "🔧",
+      "title": "",
+      "message": "",
+      "correct": "repair",
+      "explanation": ""
+    },
+    {
+      "id": "feat1",
+      "icon": "🌱",
+      "title": "",
+      "message": "",
+      "correct": "living",
+      "explanation": ""
+    },
+    {
+      "id": "many",
+      "icon": "📚",
+      "title": "",
+      "message": "",
+      "correct": "depends",
+      "explanation": ""
+    },
+    {
+      "id": "one",
+      "icon": "🎁",
+      "title": "",
+      "message": "",
+      "correct": "living",
+      "explanation": ""
+    },
+    {
+      "id": "vague",
+      "icon": "🌫️",
+      "title": "",
+      "message": "",
+      "correct": "repair",
+      "explanation": ""
+    },
+    {
+      "id": "test1",
+      "icon": "🧪",
+      "title": "",
+      "message": "",
+      "correct": "living",
+      "explanation": ""
+    },
+    {
+      "id": "spam",
+      "icon": "🎈",
+      "title": "",
+      "message": "",
+      "correct": "repair",
+      "explanation": ""
+    },
+    {
+      "id": "learn",
+      "icon": "📓",
+      "title": "",
+      "message": "",
+      "correct": "living",
+      "explanation": ""
+    }
+  ],
+  "histories": [
+    {
+      "id": "repair",
+      "icon": "🔧",
+      "title": "",
+      "messages": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "verdict": ""
+    },
+    {
+      "id": "living",
+      "icon": "🌱",
+      "title": "",
+      "messages": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "verdict": ""
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "",
+      "options": [
+        "",
+        "",
+        ""
+      ],
+      "correct": 2,
+      "explanation": ""
+    },
+    {
+      "id": "q2",
+      "question": "",
+      "options": [
+        "",
+        "",
+        ""
+      ],
+      "correct": 2,
+      "explanation": ""
+    },
+    {
+      "id": "q3",
+      "question": "",
+      "options": [
+        "",
+        "",
+        ""
+      ],
+      "correct": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q4",
+      "question": "",
+      "options": [
+        "",
+        "",
+        ""
+      ],
+      "correct": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q5",
+      "question": "",
+      "options": [
+        "",
+        "",
+        ""
+      ],
+      "correct": 1,
+      "explanation": ""
+    },
+    {
+      "id": "q6",
+      "question": "",
+      "options": [
+        "",
+        "",
+        ""
+      ],
+      "correct": 0,
+      "explanation": ""
+    }
+  ],
+  "badges": [
+    {
+      "id": "first-game",
+      "icon": "🎮",
+      "title": "",
+      "description": ""
+    },
+    {
+      "id": "sharp-eye",
+      "icon": "👀",
+      "title": "",
+      "description": ""
+    },
+    {
+      "id": "builder",
+      "icon": "✨",
+      "title": "",
+      "description": ""
+    },
+    {
+      "id": "checker",
+      "icon": "🔍",
+      "title": "",
+      "description": ""
+    },
+    {
+      "id": "quiz",
+      "icon": "🎓",
+      "title": "",
+      "description": ""
+    },
+    {
+      "id": "language",
+      "icon": "🌍",
+      "title": "",
+      "description": ""
+    }
+  ],
+  "safety": {
+    "secrets": "",
+    "honesty": "",
+    "reviewNote": ""
+  }
+}
